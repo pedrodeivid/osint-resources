@@ -90,6 +90,7 @@
 - [OSINT Search](https://osintsearch.org/) - consulta username e e-mail.
 - [Behind the Email](https://behindtheemail.com/) - consulta e-mail e correlaciona perfis públicos, fotos e muito mais, 3 consultas gratuitas por dia.
 - [Emailsherlock](https://www.emailsherlock.com/) - validador rápido e eficiente para e-mails.
+- [EmailOSINT](https://emailosint.org/) - enriquecimento de dados abrangente e acessível. 
 
 ---
 
@@ -135,6 +136,7 @@
 - [crt.sh](https://crt.sh/) - análise de certificados de transparência de um site.
 - [CertKit Search](https://www.certkit.io/tools/ct-logs/) - ferramenta voltada para monitoramento de segurança, pesquisa de domínios e alertas de expiração.
 - [CertObserver](https://certobserver.com/ct-search) - agrupa resultados por conjuntos de SAN (Subject Alternative Name) para ajudar a identificar renovações perdidas.
+- [Lookyloo](https://lookyloo.circl.lu/) - registra redirecionamentos, solicitações e recursos para análise forense da web. 
 
 ---
 
@@ -270,7 +272,6 @@ Todos aqui têm a função de servir como análise de links, relações e grafos
 - [osint.ly](https://osint.ly/modules) - contém diversas APIs para diversos serviços além dos populares e integração com LLM para buscas unificadas em OSINT.
 - [Kagi Search](https://kagi.com/) - combina todos os mecanismos de buscas mais populares para agregar mais resultados.
 - [SearXNG](https://searx.space/) - site de instâncias para utilizar o navegador de código aberto. Permite consultas unificadas reunidas em uma única página de diversos motores de busca, permite anonimidade TOR, atalhos e mais.
-- [Decodo](https://decodo.com/) - solução de proxys e scraping web com IA.
 - [CordCat](https://cord.cat/) - análise de breachs, dados e conexões de uma conta de Discord.
 - [Browser.lol](https://browser.lol/pt) - navegador isolado em nuvem.
 - [Browserling](https://www.browserling.com/) - navegador isolado em nuvem, possível simular diferentes ambientes.
@@ -279,19 +280,22 @@ Todos aqui têm a função de servir como análise de links, relações e grafos
 - [Picmany](https://picmany.com/) - visualizar perfis, postagens e reels de contas públicas no Instagram de forma "anônima".
 - [Web Resource Ledger](https://webresourceledger.com/) - capture qualquer página da web e obtenha um pacote de evidências assinado e com registro de data e hora.
 - [Grayhat Warfare](https://grayhatwarfare.com/) — busca buckets expostos e mal configurados.
+- [Kaos](https://kaos.lat/) - obtenha informações e insights sobre usuários do Discord
 
 ---
 
 ## Blogs e recursos úteis (bônus)
 
-- [Bellingcat](https://www.bellingcat.com/category/resources/) - Bellingcat oferece recursos e metodologias para diversos casos reais de OSINT.
-- [Resource-1](https://osintteam.blog/leaks-and-breaches-for-osint-a7e3eb6bb56f) - Panorama geral de como encontrar vazamentos e violações para OSINT, guias e ferramentas úteis.
-- [Resource-2](https://www.osint.industries/project/know-your-enemy-how-osint-collaboration-can-profile-a-predator) - Caso prático de como OSINT pode ser usado para traçar o perfil de um predador.
-- [Resource-3](https://www.secjuice.com/use-osint-to-investigate-a-phishing-scam/) - Como investigar campanhas de phishing usando OSINT. 
-- [OSINT-Brazuca](https://github.com/osintbrazuca/osint-brazuca/) - Projeto extremamente útil que agrega fontes de dados públicos, métodos e ferramentas para OSINT no contexto do Brasil, deem uma força lá!
-- [OSINT Radar](https://osintradar.com/) - Diretório online que reúne e organiza ferramentas, fluxos de trabalho e recursos voltados para OSINT. Eficiente e organizado.
-- [Thinkpol](https://think-pol.com/tools) - Ferramentas gratuitas de inteligência para o Reddit.
-- [Kasm Workspaces](https://kasm.com/) - Permite adicionar sistemas operacionais diretamente no navegador em contêineres, isolamento de ambiente efêmeros e mais. 
+- [Bellingcat](https://www.bellingcat.com/category/resources/) - bellingcat oferece recursos e metodologias para diversos casos reais de OSINT.
+- [Resource-1](https://osintteam.blog/leaks-and-breaches-for-osint-a7e3eb6bb56f) - panorama geral de como encontrar vazamentos e violações para OSINT, guias e ferramentas úteis.
+- [Resource-2](https://www.osint.industries/project/know-your-enemy-how-osint-collaboration-can-profile-a-predator) - caso prático de como OSINT pode ser usado para traçar o perfil de um predador.
+- [Resource-3](https://www.secjuice.com/use-osint-to-investigate-a-phishing-scam/) - como investigar campanhas de phishing usando OSINT. 
+- [OSINT-Brazuca](https://github.com/osintbrazuca/osint-brazuca/) - projeto extremamente útil que agrega fontes de dados públicos, métodos e ferramentas para OSINT no contexto do Brasil, deem uma força lá!
+- [OSINT Radar](https://osintradar.com/) - diretório online que reúne e organiza ferramentas, fluxos de trabalho e recursos voltados para OSINT. Eficiente e organizado.
+- [Thinkpol](https://think-pol.com/tools) - ferramentas gratuitas de inteligência para o Reddit.
+- [Kasm Workspaces](https://kasm.com/) - permite adicionar sistemas operacionais diretamente no navegador em contêineres, isolamento de ambiente efêmeros e mais.
+- [Alternativeto](https://alternativeto.net/) - permite buscar alternativas para serviços, isso inclui ferramentas OSINT e Cibersegurança.
+- [OH SHINT!](https://ohshint.gitbook.io/oh-shint-its-a-blog) - lista completa com diversas ferramentas por categoria. 
 
 ---
 
