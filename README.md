@@ -162,6 +162,7 @@
 - [OSINTLeak](https://osintleak.com/) — mostra senhas completas e monitora vazamentos.
 - [OathNet](https://oathnet.org/) — cobre e-mail, vazamentos de redes sociais, Discord e IPs.
 - [Intelligence Security](https://intelligencesecurity.io/) - cobre e-mail, telefone, domínios IPs e mais.
+- [OsintX](https://www.osintx.io/) - vazamentos de e-mail, roblox, fivem e mais. 
 
 ---
 
@@ -305,9 +306,8 @@ Todos aqui têm a função de servir como análise de links, relações e grafos
 - [OSINT Radar](https://osintradar.com/) - diretório online que reúne e organiza ferramentas, fluxos de trabalho e recursos voltados para OSINT. Eficiente e organizado.
 - [Thinkpol](https://think-pol.com/tools) - ferramentas gratuitas de inteligência para o Reddit.
 - [Kasm Workspaces](https://kasm.com/) - permite adicionar sistemas operacionais diretamente no navegador em contêineres, isolamento de ambiente efêmeros e mais.
-- [Alternativeto](https://alternativeto.net/) - permite buscar alternativas para serviços, isso inclui ferramentas OSINT e Cibersegurança.
 - [OH SHINT!](https://ohshint.gitbook.io/oh-shint-its-a-blog) - lista completa com diversas ferramentas por categoria.
-- [SimilarSites](https://www.similarsites.com/) - alternativa ao alternativeto com base de dados maior a respeito de alternativas a recursos.
+- [Semrush](https://www.semrush.com/) - serviço para consultar sites similares, contém o maior banco de dados considerando serviços parecidos.
 
 ---
 
