@@ -90,7 +90,8 @@
 - [OSINT Search](https://osintsearch.org/) - consulta username e e-mail.
 - [Behind the Email](https://behindtheemail.com/) - consulta e-mail e correlaciona perfis públicos, fotos e muito mais, 3 consultas gratuitas por dia.
 - [Emailsherlock](https://www.emailsherlock.com/) - validador rápido e eficiente para e-mails.
-- [EmailOSINT](https://emailosint.org/) - enriquecimento de dados abrangente e acessível. 
+- [EmailOSINT](https://emailosint.org/) - enriquecimento de dados abrangente e acessível.
+- [CheckMate](https://checkmate.bio/) - busca em mais de 2.500 sites por contas vinculadas.
 
 ---
 
@@ -106,7 +107,13 @@
 - [Eyecon](https://play.google.com/store/apps/details?id=com.eyecon.global) — semelhante ao Truecaller e reverse contact.
 - [Sync.me](https://sync.me/) - identificador de chamadas e busca reversa de celular com informações extras de IA.
 - [Tellows](https://www.tellows.com.br/) - busca reversa de números de celular por reputação comunitária.
-- [hlrlookup](https://www.hlrlookup.com/) - validador global e checagem de status para números de celulares. 
+- [hlrlookup](https://www.hlrlookup.com/) - validador global e checagem de status para números de celulares.
+- [Qual Empresa Me Ligou](https://qualempresameligou.com.br/) - identifica CNPJ e razão social ligadas a um número de celular.
+- [Whoscall](https://web.whoscall.com/) - identificador de chamadas e bloqueador de spam.
+- [WhatsApp DP Viewer & Downloader](https://whatsapp.checkleaked.cc/) - busca reversa por foto de perfil, informações comerciais, dorks, vazamentos e informações do Telegram associados a um número de WhatsApp.
+- [Dono do Zap](https://donodozap.com.br/) - busca reversa por proprietário de um número de celular do brasil.
+- [AppLocal](https://applocal.com.br/telefones) - busca empresas, telefones, bairros e outras informações.
+- [Lista Mais](https://www.listamais.com.br/) - busca por empresas e profissionais com filtro de celular, nome, endereço e região.
 
 ---
 
@@ -136,7 +143,9 @@
 - [crt.sh](https://crt.sh/) - análise de certificados de transparência de um site.
 - [CertKit Search](https://www.certkit.io/tools/ct-logs/) - ferramenta voltada para monitoramento de segurança, pesquisa de domínios e alertas de expiração.
 - [CertObserver](https://certobserver.com/ct-search) - agrupa resultados por conjuntos de SAN (Subject Alternative Name) para ajudar a identificar renovações perdidas.
-- [Lookyloo](https://lookyloo.circl.lu/) - registra redirecionamentos, solicitações e recursos para análise forense da web. 
+- [Lookyloo](https://lookyloo.circl.lu/) - registra redirecionamentos, solicitações e recursos para análise forense da web.
+- [Cookieserve](https://www.cookieserve.com/) - verifica cookies e rastreadores de um site.
+- [Blacklight](https://themarkup.org/blacklight/) - verifica rastreadores e cookies de um site, com ênfase em tecnologias e identificação social. 
 
 ---
 
@@ -255,6 +264,7 @@ Todos aqui têm a função de servir como análise de links, relações e grafos
 - [Noimosiny](https://noimosiny.com/) - busca de e-mail e username em centenas de módulos. Permite uma busca gratuita.
 - [FingerPrint.to](https://fingerprint.to/) - pesquise em diversas plataformas, e-mails e celulares.
 - [Opsis](https://useopsis.com/) - busca por username ou e-mail contém módulos específicos de buscas, 3 créditos gratuitos diários.
+- [seer](https://seer.to/) - busca em quatro fontes, sendo e-mail, people search, username e domínio.
 
 ---
 
@@ -281,6 +291,7 @@ Todos aqui têm a função de servir como análise de links, relações e grafos
 - [Web Resource Ledger](https://webresourceledger.com/) - capture qualquer página da web e obtenha um pacote de evidências assinado e com registro de data e hora.
 - [Grayhat Warfare](https://grayhatwarfare.com/) — busca buckets expostos e mal configurados.
 - [Kaos](https://kaos.lat/) - obtenha informações e insights sobre usuários do Discord
+- [Consensus OSINT](https://github.com/OSINT-Experts-Society/Consensus-OSINT) - ferramenta em linha de comando com módulos abrangentes e robustos para username, e-mail e telefone.
 
 ---
 
@@ -295,7 +306,8 @@ Todos aqui têm a função de servir como análise de links, relações e grafos
 - [Thinkpol](https://think-pol.com/tools) - ferramentas gratuitas de inteligência para o Reddit.
 - [Kasm Workspaces](https://kasm.com/) - permite adicionar sistemas operacionais diretamente no navegador em contêineres, isolamento de ambiente efêmeros e mais.
 - [Alternativeto](https://alternativeto.net/) - permite buscar alternativas para serviços, isso inclui ferramentas OSINT e Cibersegurança.
-- [OH SHINT!](https://ohshint.gitbook.io/oh-shint-its-a-blog) - lista completa com diversas ferramentas por categoria. 
+- [OH SHINT!](https://ohshint.gitbook.io/oh-shint-its-a-blog) - lista completa com diversas ferramentas por categoria.
+- [SimilarSites](https://www.similarsites.com/) - alternativa ao alternativeto com base de dados maior a respeito de alternativas a recursos.
 
 ---
 
