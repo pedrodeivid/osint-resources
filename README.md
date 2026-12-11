@@ -91,8 +91,6 @@
 - [Behind the Email](https://behindtheemail.com/) - consulta e-mail e correlaciona perfis públicos, fotos e muito mais, 3 consultas gratuitas por dia.
 - [Emailsherlock](https://www.emailsherlock.com/) - validador rápido e eficiente para e-mails.
 - [EmailOSINT](https://emailosint.org/) - enriquecimento de dados abrangente e acessível.
-- [CheckMate](https://checkmate.bio/) - busca em mais de 2.500 sites por contas vinculadas.
-
 ---
 
 ## Celular
