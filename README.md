@@ -308,14 +308,6 @@ Todos aqui têm a função de servir como análise de links, relações e grafos
 - [OSINT Radar](https://osintradar.com/) - Diretório online que reúne e organiza ferramentas, fluxos de trabalho e recursos voltados para OSINT. Eficiente e organizado.
 - [Thinkpol](https://think-pol.com/tools) - Ferramentas gratuitas de inteligência para o Reddit.
 - [Kasm Workspaces](https://kasm.com/) - Permite adicionar sistemas operacionais diretamente no navegador em contêineres, isolamento de ambiente efêmeros e mais. 
-- [Bellingcat](https://www.bellingcat.com/category/resources/) - bellingcat oferece recursos e metodologias para diversos casos reais de OSINT.
-- [Resource-1](https://osintteam.blog/leaks-and-breaches-for-osint-a7e3eb6bb56f) - panorama geral de como encontrar vazamentos e violações para OSINT, guias e ferramentas úteis.
-- [Resource-2](https://www.osint.industries/project/know-your-enemy-how-osint-collaboration-can-profile-a-predator) - caso prático de como OSINT pode ser usado para traçar o perfil de um predador.
-- [Resource-3](https://www.secjuice.com/use-osint-to-investigate-a-phishing-scam/) - como investigar campanhas de phishing usando OSINT. 
-- [OSINT-Brazuca](https://github.com/osintbrazuca/osint-brazuca/) - projeto extremamente útil que agrega fontes de dados públicos, métodos e ferramentas para OSINT no contexto do Brasil, deem uma força lá!
-- [OSINT Radar](https://osintradar.com/) - diretório online que reúne e organiza ferramentas, fluxos de trabalho e recursos voltados para OSINT. Eficiente e organizado.
-- [Thinkpol](https://think-pol.com/tools) - ferramentas gratuitas de inteligência para o Reddit.
-- [Kasm Workspaces](https://kasm.com/) - permite adicionar sistemas operacionais diretamente no navegador em contêineres, isolamento de ambiente efêmeros e mais.
 - [OH SHINT!](https://ohshint.gitbook.io/oh-shint-its-a-blog) - lista completa com diversas ferramentas por categoria.
 - [Semrush](https://www.semrush.com/) - serviço para consultar sites similares, contém o maior banco de dados considerando serviços parecidos.
 
