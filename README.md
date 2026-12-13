@@ -69,6 +69,8 @@
 - [Sherlock](https://github.com/sherlock-project/sherlock/) - busca em 400 sites.
 - [usernamesearcher](https://usernamesearcher.com/) - busca em mais de 1000 sites.
 - [WhatsMyName.us](https://whatsmynameapp.us/) - outra versão do WhatsMyName.
+- [WhatsMyName.io](https://whatsmyname.io/) - outra versão do WhatsMyName.
+- [Lullar](https://www.lullar.com/) - busca em 148 plataformas, interface web e acessível, sem cadastro. 
 
 ---
 
@@ -90,7 +92,7 @@
 - [OSINT Search](https://osintsearch.org/) - consulta username e e-mail.
 - [Behind the Email](https://behindtheemail.com/) - consulta e-mail e correlaciona perfis públicos, fotos e muito mais, 3 consultas gratuitas por dia.
 - [Emailsherlock](https://www.emailsherlock.com/) - validador rápido e eficiente para e-mails.
-
+- [EmailOSINT](https://emailosint.org/) - enriquecimento de dados abrangente e acessível.
 ---
 
 ## Celular
@@ -105,7 +107,13 @@
 - [Eyecon](https://play.google.com/store/apps/details?id=com.eyecon.global) — semelhante ao Truecaller e reverse contact.
 - [Sync.me](https://sync.me/) - identificador de chamadas e busca reversa de celular com informações extras de IA.
 - [Tellows](https://www.tellows.com.br/) - busca reversa de números de celular por reputação comunitária.
-- [hlrlookup](https://www.hlrlookup.com/) - validador global e checagem de status para números de celulares. 
+- [hlrlookup](https://www.hlrlookup.com/) - validador global e checagem de status para números de celulares.
+- [Qual Empresa Me Ligou](https://qualempresameligou.com.br/) - identifica CNPJ e razão social ligadas a um número de celular.
+- [Whoscall](https://web.whoscall.com/) - identificador de chamadas e bloqueador de spam.
+- [WhatsApp DP Viewer & Downloader](https://whatsapp.checkleaked.cc/) - busca reversa por foto de perfil, informações comerciais, dorks, vazamentos e informações do Telegram associados a um número de WhatsApp.
+- [Dono do Zap](https://donodozap.com.br/) - busca reversa por proprietário de um número de celular do brasil.
+- [AppLocal](https://applocal.com.br/telefones) - busca empresas, telefones, bairros e outras informações.
+- [Lista Mais](https://www.listamais.com.br/) - busca por empresas e profissionais com filtro de celular, nome, endereço e região.
 
 ---
 
@@ -135,6 +143,9 @@
 - [crt.sh](https://crt.sh/) - análise de certificados de transparência de um site.
 - [CertKit Search](https://www.certkit.io/tools/ct-logs/) - ferramenta voltada para monitoramento de segurança, pesquisa de domínios e alertas de expiração.
 - [CertObserver](https://certobserver.com/ct-search) - agrupa resultados por conjuntos de SAN (Subject Alternative Name) para ajudar a identificar renovações perdidas.
+- [Lookyloo](https://lookyloo.circl.lu/) - registra redirecionamentos, solicitações e recursos para análise forense da web.
+- [Cookieserve](https://www.cookieserve.com/) - verifica cookies e rastreadores de um site.
+- [Blacklight](https://themarkup.org/blacklight/) - verifica rastreadores e cookies de um site, com ênfase em tecnologias e identificação social. 
 
 ---
 
@@ -151,6 +162,7 @@
 - [OSINTLeak](https://osintleak.com/) — mostra senhas completas e monitora vazamentos.
 - [OathNet](https://oathnet.org/) — cobre e-mail, vazamentos de redes sociais, Discord e IPs.
 - [Intelligence Security](https://intelligencesecurity.io/) - cobre e-mail, telefone, domínios IPs e mais.
+- [OsintX](https://www.osintx.io/) - vazamentos de e-mail, roblox, fivem e mais. 
 
 ---
 
@@ -253,6 +265,7 @@ Todos aqui têm a função de servir como análise de links, relações e grafos
 - [Noimosiny](https://noimosiny.com/) - busca de e-mail e username em centenas de módulos. Permite uma busca gratuita.
 - [FingerPrint.to](https://fingerprint.to/) - pesquise em diversas plataformas, e-mails e celulares.
 - [Opsis](https://useopsis.com/) - busca por username ou e-mail contém módulos específicos de buscas, 3 créditos gratuitos diários.
+- [seer](https://seer.to/) - busca em quatro fontes, sendo e-mail, people search, username e domínio.
 
 ---
 
@@ -270,7 +283,6 @@ Todos aqui têm a função de servir como análise de links, relações e grafos
 - [osint.ly](https://osint.ly/modules) - contém diversas APIs para diversos serviços além dos populares e integração com LLM para buscas unificadas em OSINT.
 - [Kagi Search](https://kagi.com/) - combina todos os mecanismos de buscas mais populares para agregar mais resultados.
 - [SearXNG](https://searx.space/) - site de instâncias para utilizar o navegador de código aberto. Permite consultas unificadas reunidas em uma única página de diversos motores de busca, permite anonimidade TOR, atalhos e mais.
-- [Decodo](https://decodo.com/) - solução de proxys e scraping web com IA.
 - [CordCat](https://cord.cat/) - análise de breachs, dados e conexões de uma conta de Discord.
 - [Browser.lol](https://browser.lol/pt) - navegador isolado em nuvem.
 - [Browserling](https://www.browserling.com/) - navegador isolado em nuvem, possível simular diferentes ambientes.
@@ -279,6 +291,8 @@ Todos aqui têm a função de servir como análise de links, relações e grafos
 - [Picmany](https://picmany.com/) - visualizar perfis, postagens e reels de contas públicas no Instagram de forma "anônima".
 - [Web Resource Ledger](https://webresourceledger.com/) - capture qualquer página da web e obtenha um pacote de evidências assinado e com registro de data e hora.
 - [Grayhat Warfare](https://grayhatwarfare.com/) — busca buckets expostos e mal configurados.
+- [Kaos](https://kaos.lat/) - obtenha informações e insights sobre usuários do Discord
+- [Consensus OSINT](https://github.com/OSINT-Experts-Society/Consensus-OSINT) - ferramenta em linha de comando com módulos abrangentes e robustos para username, e-mail e telefone.
 
 ---
 
@@ -293,6 +307,16 @@ Todos aqui têm a função de servir como análise de links, relações e grafos
 - [OSINT Radar](https://osintradar.com/) - Diretório online que reúne e organiza ferramentas, fluxos de trabalho e recursos voltados para OSINT. Eficiente e organizado.
 - [Thinkpol](https://think-pol.com/tools) - Ferramentas gratuitas de inteligência para o Reddit.
 - [Kasm Workspaces](https://kasm.com/) - Permite adicionar sistemas operacionais diretamente no navegador em contêineres, isolamento de ambiente efêmeros e mais. 
+- [Bellingcat](https://www.bellingcat.com/category/resources/) - bellingcat oferece recursos e metodologias para diversos casos reais de OSINT.
+- [Resource-1](https://osintteam.blog/leaks-and-breaches-for-osint-a7e3eb6bb56f) - panorama geral de como encontrar vazamentos e violações para OSINT, guias e ferramentas úteis.
+- [Resource-2](https://www.osint.industries/project/know-your-enemy-how-osint-collaboration-can-profile-a-predator) - caso prático de como OSINT pode ser usado para traçar o perfil de um predador.
+- [Resource-3](https://www.secjuice.com/use-osint-to-investigate-a-phishing-scam/) - como investigar campanhas de phishing usando OSINT. 
+- [OSINT-Brazuca](https://github.com/osintbrazuca/osint-brazuca/) - projeto extremamente útil que agrega fontes de dados públicos, métodos e ferramentas para OSINT no contexto do Brasil, deem uma força lá!
+- [OSINT Radar](https://osintradar.com/) - diretório online que reúne e organiza ferramentas, fluxos de trabalho e recursos voltados para OSINT. Eficiente e organizado.
+- [Thinkpol](https://think-pol.com/tools) - ferramentas gratuitas de inteligência para o Reddit.
+- [Kasm Workspaces](https://kasm.com/) - permite adicionar sistemas operacionais diretamente no navegador em contêineres, isolamento de ambiente efêmeros e mais.
+- [OH SHINT!](https://ohshint.gitbook.io/oh-shint-its-a-blog) - lista completa com diversas ferramentas por categoria.
+- [Semrush](https://www.semrush.com/) - serviço para consultar sites similares, contém o maior banco de dados considerando serviços parecidos.
 
 ---
 
