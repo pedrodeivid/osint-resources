@@ -69,6 +69,8 @@
 - [Sherlock](https://github.com/sherlock-project/sherlock/) - busca em 400 sites.
 - [usernamesearcher](https://usernamesearcher.com/) - busca em mais de 1000 sites.
 - [WhatsMyName.us](https://whatsmynameapp.us/) - outra versão do WhatsMyName.
+- [WhatsMyName.io](https://whatsmyname.io/) - outra versão do WhatsMyName.
+- [Lullar](https://www.lullar.com/) - busca em 148 plataformas, interface web e acessível, sem cadastro. 
 
 ---
 
