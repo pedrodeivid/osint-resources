@@ -284,7 +284,7 @@
 - [Bellingcat](https://www.bellingcat.com/category/resources/) - bellingcat oferece recursos e metodologias para diversos casos reais de OSINT.
 - [H1DR4 — Como verificar uma página arquivada da Expo ’98](https://github.com/nativ3ai/H1DR4/blob/main/examples/expo98-arquivo-pt.md) - guia gratuito em português com figuras e fontes para comparar a captura de tela, o HTML e a imagem original no Arquivo.pt. Inclui a solução de um desafio da Bellingcat.
 - [Resource-1](https://osintteam.blog/leaks-and-breaches-for-osint-a7e3eb6bb56f) - panorama geral de como encontrar vazamentos e violações para OSINT, guias e ferramentas úteis.
-- [Resource-2](https://www.osint.industries/project/know-your-enemy-how-osint-collaboration-can-profile-a-predator) - Caso prático de como OSINT pode ser usado para traçar o perfil de um predador.
+- [Resource-2](https://www.osint.industries/project/know-your-enemy-how-osint-collaboration-can-profile-a-predator) - caso prático de como OSINT pode ser usado para traçar o perfil de um predador.
 - [Resource-3](https://www.secjuice.com/use-osint-to-investigate-a-phishing-scam/) - como investigar campanhas de phishing usando OSINT. 
 - [OSINT-Brazuca](https://github.com/osintbrazuca/osint-brazuca/) - projeto extremamente útil que agrega fontes de dados públicos, métodos e ferramentas para OSINT no contexto do Brasil, deem uma força lá!
 - [OSINT Radar](https://osintradar.com/) - diretório online que reúne e organiza ferramentas, fluxos de trabalho e recursos voltados para OSINT. Eficiente e organizado.
