@@ -46,7 +46,6 @@
 - [IPs](#ips)
 - [Pessoas / Background](#pessoas--background)
 - [Extensões](#extensões)
-- [Frameworks e agregadores](#frameworks-e-agregadores)
 - [Buscas unificadas](#buscas-unificadas)
 - [Outros](#outros)
 - [Blogs](#blogs-e-recursos-úteis-bônus)
@@ -93,6 +92,7 @@
 - [Behind the Email](https://behindtheemail.com/) - consulta e-mail e correlaciona perfis públicos, fotos e muito mais, 3 consultas gratuitas por dia.
 - [Emailsherlock](https://www.emailsherlock.com/) - validador rápido e eficiente para e-mails.
 - [EmailOSINT](https://emailosint.org/) - enriquecimento de dados abrangente e acessível.
+
 ---
 
 ## Celular
@@ -162,7 +162,8 @@
 - [OSINTLeak](https://osintleak.com/) — mostra senhas completas e monitora vazamentos.
 - [OathNet](https://oathnet.org/) — cobre e-mail, vazamentos de redes sociais, Discord e IPs.
 - [Intelligence Security](https://intelligencesecurity.io/) - cobre e-mail, telefone, domínios IPs e mais.
-- [OsintX](https://www.osintx.io/) - vazamentos de e-mail, roblox, fivem e mais. 
+- [OsintX](https://www.osintx.io/) - vazamentos de e-mail, roblox, fivem e mais.
+- [OpenSense](https://opensense.su/) - reúne os maiores bancos de dados de violações e organiza identificadores em grafos, 2 consultas gratuitas por dia. 
 
 ---
 
@@ -197,9 +198,8 @@
 
 ## IPs
 
-- [IPInfo](https://ipinfo.io/) — informações genéricas sobre IP.
+- [IPInfo](https://ipinfo.io/) — informações gerais sobre IP, incluindo ASN e dados agregados. 
 - [AbuseIPDB](https://www.abuseipdb.com/) — denúncias, reputação e blacklists para IPs.
-- [Zeus Grabber](https://github.com/drcrypterdotru/Zeus-Grabber) — IP reverso, gerador de IP, conversão de domínio para IP, busca no Google, SQLi e integração com Zone-H.
 
 ---
 
@@ -227,26 +227,6 @@
 
 ---
 
-## Frameworks e agregadores
-
-- [Caipora](https://caipora.pro/) — agregador voltado a dados abertos brasileiros.
-- [OSINT Framework](https://osintframework.com/) — clássico e muito usado; agrega diversas fontes e ferramentas OSINT.
-- [CAPIVARA OSINT](https://www.capivaraosint.cc/) — OSINT Framework brasileiro.
-
----
-
-## Link Analysis
-
-Todos aqui têm a função de servir como análise de links, relações e grafos.
-
-- [Maltego](https://www.maltego.com/) — referência clássica em análise de vínculos e pivoting visual.
-- [Spiderfoot](https://github.com/smicallef/spiderfoot) — framework automatizado com boa capacidade de coleta e correlação.
-- [Horizon](https://shadowdragon.io/horizon/) — plataforma paga com foco investigativo e análise de relações.
-- [Gephi](https://gephi.org/) — ferramenta robusta para visualização e exploração de grafos.
-- [Crimewall](https://sociallinks.io/products/sl-crimewall) — solução paga voltada a análise visual e investigação.
-
----
-
 ## Buscas unificadas
 
 - [PyOsint](https://github.com/syamsv/Pyosint) — busca usernames, subdomínios e links de sites.
@@ -266,6 +246,7 @@ Todos aqui têm a função de servir como análise de links, relações e grafos
 - [FingerPrint.to](https://fingerprint.to/) - pesquise em diversas plataformas, e-mails e celulares.
 - [Opsis](https://useopsis.com/) - busca por username ou e-mail contém módulos específicos de buscas, 3 créditos gratuitos diários.
 - [seer](https://seer.to/) - busca em quatro fontes, sendo e-mail, people search, username e domínio.
+- [OsintX Tools](https://osintxintelligence.com/) - agregador de consultas para exposições, enriquecimento e feeds de inteligência de ameaças. 
 
 ---
 
@@ -294,22 +275,26 @@ Todos aqui têm a função de servir como análise de links, relações e grafos
 - [Grayhat Warfare](https://grayhatwarfare.com/) — busca buckets expostos e mal configurados.
 - [Kaos](https://kaos.lat/) - obtenha informações e insights sobre usuários do Discord
 - [Consensus OSINT](https://github.com/OSINT-Experts-Society/Consensus-OSINT) - ferramenta em linha de comando com módulos abrangentes e robustos para username, e-mail e telefone.
+- [Rosint](https://rosint.dev/) - pesquise qualquer nome de usuário do Reddit para visualizar suas postagens excluídas , comentários removidos e perfis privados.
 
 ---
 
 ## Blogs e recursos úteis (bônus)
 
-- [Bellingcat](https://www.bellingcat.com/category/resources/) - Bellingcat oferece recursos e metodologias para diversos casos reais de OSINT.
-- [H1DR4 — Como verificar uma página arquivada da Expo ’98](https://github.com/nativ3ai/H1DR4/blob/main/examples/expo98-arquivo-pt.md) - Guia gratuito em português com figuras e fontes para comparar a captura de tela, o HTML e a imagem original no Arquivo.pt. Inclui a solução de um desafio da Bellingcat.
-- [Resource-1](https://osintteam.blog/leaks-and-breaches-for-osint-a7e3eb6bb56f) - Panorama geral de como encontrar vazamentos e violações para OSINT, guias e ferramentas úteis.
+- [Bellingcat](https://www.bellingcat.com/category/resources/) - bellingcat oferece recursos e metodologias para diversos casos reais de OSINT.
+- [H1DR4 — Como verificar uma página arquivada da Expo ’98](https://github.com/nativ3ai/H1DR4/blob/main/examples/expo98-arquivo-pt.md) - guia gratuito em português com figuras e fontes para comparar a captura de tela, o HTML e a imagem original no Arquivo.pt. Inclui a solução de um desafio da Bellingcat.
+- [Resource-1](https://osintteam.blog/leaks-and-breaches-for-osint-a7e3eb6bb56f) - panorama geral de como encontrar vazamentos e violações para OSINT, guias e ferramentas úteis.
 - [Resource-2](https://www.osint.industries/project/know-your-enemy-how-osint-collaboration-can-profile-a-predator) - Caso prático de como OSINT pode ser usado para traçar o perfil de um predador.
-- [Resource-3](https://www.secjuice.com/use-osint-to-investigate-a-phishing-scam/) - Como investigar campanhas de phishing usando OSINT. 
-- [OSINT-Brazuca](https://github.com/osintbrazuca/osint-brazuca/) - Projeto extremamente útil que agrega fontes de dados públicos, métodos e ferramentas para OSINT no contexto do Brasil, deem uma força lá!
-- [OSINT Radar](https://osintradar.com/) - Diretório online que reúne e organiza ferramentas, fluxos de trabalho e recursos voltados para OSINT. Eficiente e organizado.
-- [Thinkpol](https://think-pol.com/tools) - Ferramentas gratuitas de inteligência para o Reddit.
-- [Kasm Workspaces](https://kasm.com/) - Permite adicionar sistemas operacionais diretamente no navegador em contêineres, isolamento de ambiente efêmeros e mais. 
+- [Resource-3](https://www.secjuice.com/use-osint-to-investigate-a-phishing-scam/) - como investigar campanhas de phishing usando OSINT. 
+- [OSINT-Brazuca](https://github.com/osintbrazuca/osint-brazuca/) - projeto extremamente útil que agrega fontes de dados públicos, métodos e ferramentas para OSINT no contexto do Brasil, deem uma força lá!
+- [OSINT Radar](https://osintradar.com/) - diretório online que reúne e organiza ferramentas, fluxos de trabalho e recursos voltados para OSINT. Eficiente e organizado.
+- [Thinkpol](https://think-pol.com/tools) - ferramentas gratuitas de inteligência para o Reddit e também para citações em fóruns, canais e comunidades gerais.
+- [Kasm Workspaces](https://kasm.com/) - permite adicionar sistemas operacionais diretamente no navegador em contêineres, isolamento de ambiente efêmeros e mais. 
 - [OH SHINT!](https://ohshint.gitbook.io/oh-shint-its-a-blog) - lista completa com diversas ferramentas por categoria.
 - [Semrush](https://www.semrush.com/) - serviço para consultar sites similares, contém o maior banco de dados considerando serviços parecidos.
+- [terminal6](https://terminal6.org/) - terminal linux com ferramentas OSINT pré-instaladas diretamente no navegador.
+- [OSINT Tools Directory](https://osinttools.io/) - entrega ferramentas necessárias de acordo com sua consulta, além de permitir buscas organizadas e categorizadas.
+- [LinuxOnTab](https://linuxontab.com/shell/) - terminal linux responsivo diretamente no navegador, útil para shells descartáveis.
 
 ---
 
