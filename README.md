@@ -262,6 +262,7 @@
 - [WayBackPack](https://github.com/jsvine/waybackpack/) — baixa histórico de arquivamentos específicos.
 - [FBI Watchdog](https://github.com/DarkWebInformer/FBI_Watchdog/) — ajuda a configurar monitoramento DNS, onion, WHOIS e outros sinais; é mais técnico.
 - [twtData Trends](https://twtdata.com/twitter-trends/) — arquivo dos trending topics do X (Twitter) por país e por dia; útil para ver o que estava em alta numa data específica.
+- [IGDataHub](https://igdatahub.com/) — consulta gratuita de perfis públicos do Instagram (seguidores, seguindo, taxa de engajamento) e histórico datado de seguidores das contas acompanhadas.
 - [osint.ly](https://osint.ly/modules) - contém diversas APIs para diversos serviços além dos populares e integração com LLM para buscas unificadas em OSINT.
 - [Kagi Search](https://kagi.com/) - combina todos os mecanismos de buscas mais populares para agregar mais resultados.
 - [SearXNG](https://searx.space/) - site de instâncias para utilizar o navegador de código aberto. Permite consultas unificadas reunidas em uma única página de diversos motores de busca, permite anonimidade TOR, atalhos e mais.
