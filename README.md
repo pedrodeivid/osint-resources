@@ -114,6 +114,7 @@
 - [Dono do Zap](https://donodozap.com.br/) - busca reversa por proprietário de um número de celular do brasil.
 - [AppLocal](https://applocal.com.br/telefones) - busca empresas, telefones, bairros e outras informações.
 - [Lista Mais](https://www.listamais.com.br/) - busca por empresas e profissionais com filtro de celular, nome, endereço e região.
+- [numlookupapi](https://numlookupapi.com/) - pesquisa e validação rápida de números de celulares. 
 
 ---
 
@@ -164,6 +165,7 @@
 - [Intelligence Security](https://intelligencesecurity.io/) - cobre e-mail, telefone, domínios IPs e mais.
 - [OsintX](https://www.osintx.io/) - vazamentos de e-mail, roblox, fivem e mais.
 - [OpenSense](https://opensense.su/) - reúne os maiores bancos de dados de violações e organiza identificadores em grafos, 2 consultas gratuitas por dia. 
+- [HudsonRock](https://www.hudsonrock.com/cavalier/) - permite buscas gratuitas limitadas a respeito de violações, possui módulos distintos. 
 
 ---
 
@@ -246,7 +248,9 @@
 - [FingerPrint.to](https://fingerprint.to/) - pesquise em diversas plataformas, e-mails e celulares.
 - [Opsis](https://useopsis.com/) - busca por username ou e-mail contém módulos específicos de buscas, 3 créditos gratuitos diários.
 - [seer](https://seer.to/) - busca em quatro fontes, sendo e-mail, people search, username e domínio.
-- [OsintX Tools](https://osintxintelligence.com/) - agregador de consultas para exposições, enriquecimento e feeds de inteligência de ameaças. 
+- [OsintX Tools](https://osintxintelligence.com/) - agregador de consultas para exposições, enriquecimento e feeds de inteligência de ameaças.
+- [Expose](https://expose.team/tools) - diversos módulos de consultas OSINT.
+- [TraceFind](https://tracefind.info/tools) - permite buscas em redes sociais e serviços específicos por buscas reversas de usuários. 
 
 ---
 
@@ -296,6 +300,8 @@
 - [terminal6](https://terminal6.org/) - terminal linux com ferramentas OSINT pré-instaladas diretamente no navegador.
 - [OSINT Tools Directory](https://osinttools.io/) - entrega ferramentas necessárias de acordo com sua consulta, além de permitir buscas organizadas e categorizadas.
 - [LinuxOnTab](https://linuxontab.com/shell/) - terminal linux responsivo diretamente no navegador, útil para shells descartáveis.
+- [Distrosea](https://distrosea.com/pt/) - teste distros linux diretamente pelo navegador, com limite de tempo.
+- [SealSkin](https://sealskin.app/) - executa aplicativos de desktop em contêineres isolados em um servidor que você controla e os transmite para qualquer navegador ou celular.
 
 ---
 
